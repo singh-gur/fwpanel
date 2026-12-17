@@ -178,7 +178,7 @@ just check-flatpak       # inspect the narrow sandbox permissions
 flatpak run io.github.singh_gur.fwpanel
 ```
 
-The builder installs the pinned GNOME 49 runtime/SDK and Rust/Node SDK
+The builder installs the pinned GNOME 51 runtime/SDK and Rust/Node SDK
 extensions from Flathub; source downloads happen before the offline build.
 `just flatpak-sources` regenerates dependency manifests after lockfile changes.
 The app itself is a local build, not published on Flathub.
