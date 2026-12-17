@@ -20,8 +20,8 @@ const BUS_NAME: &str = "io.github.singh_gur.Fwpanel1";
 const OBJECT_PATH: &str = "/io/github/singh_gur/Fwpanel1";
 
 /// `framework_lib` release this service is pinned against. Keep in sync with
-/// the `=0.6.5` pin in `Cargo.toml`.
-const LIBRARY_VERSION: &str = "0.6.5";
+/// the `=0.6.7` pin in `Cargo.toml`.
+const LIBRARY_VERSION: &str = "0.6.7";
 
 struct Fwpanel1 {
     polkit: auth::Polkit,

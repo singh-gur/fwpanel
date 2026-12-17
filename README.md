@@ -27,7 +27,7 @@ Svelte UI → Tauri commands → system D-Bus → fwpanel-service → framework_
 ```
 
 The GUI stays unprivileged. A separately installed host service uses
-`framework_lib` (initially pinned to 0.6.5) through the kernel EC driver.
+`framework_lib` (pinned to 0.6.7) through the kernel EC driver.
 Hardware logic remains upstream; fwpanel does not duplicate EC/ioctl code.
 This replaces the original CLI-wrapper design: no CLI subprocesses, output
 parsing, or CLI fallback.

@@ -21,7 +21,7 @@ and verifies by readback — no automatic retries. `crates/fwpanel-service`
 serves `GetServiceInfo`, `GetPower`, `SetChargeLimit`, `GetPorts` (four USB-C
 PD power states, per-port failures independent), and `GetInputDeck` (deck
 power state + touchpad presence; slot inventory not exposed) — all through
-`framework_lib =0.6.5`, kernel cros_ec driver only, supported only on
+`framework_lib =0.6.7`, kernel cros_ec driver only, supported only on
 Framework Laptop 13 AMD Ryzen AI 300. Follow
 [plans/initial-development.md](plans/initial-development.md) for contracts and
 owner-approved phase gates. First supported target: Framework Laptop 13
@@ -44,7 +44,7 @@ Rules for implementation:
 
 - The GUI remains unprivileged and never accesses the EC, hardware sysfs, or
   `framework_lib` directly. Only the separately installed host service uses
-  `framework_lib`, initially pinned to `=0.6.5` with default features disabled.
+  `framework_lib`, pinned to `=0.6.7` with default features disabled.
 - Reuse upstream hardware logic through the kernel EC driver. Do not duplicate
   EC protocols/ioctl code, broaden device permissions, or silently switch drivers.
 - Tauri handlers in `src-tauri/src/lib.rs` are thin typed D-Bus clients returning

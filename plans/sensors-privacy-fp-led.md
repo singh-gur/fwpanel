@@ -53,8 +53,8 @@ Observed in the repository during planning; all line references verified.
   connection with `WRITE_TIMEOUT` (150s) at lines 107-130.
 - **Card render ladder** (`PortsCard.svelte:78-113`, `InputDeckCard.svelte:43-71`):
   data → unsupported → error with last-success time → `Skeleton`.
-- **Upstream APIs** (framework_lib 0.6.5, pinned `=0.6.5`):
-  - `CrosEcDriver` is public (`src/chromium_ec/mod.rs:215`) exposing `read_memory`.
+- **Upstream APIs** (framework_lib 0.6.7, pinned `=0.6.7`):
+  - `CrosEcDriver` is public (`src/chromium_ec/mod.rs:229`) exposing `read_memory`.
   - `power::print_thermal()` only prints to stdout and returns nothing; the
     offsets and the `TempSensor` decoder are private.
   - `ec.get_privacy_info() -> EcResult<(bool, bool)>` (microphone, camera),

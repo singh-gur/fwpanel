@@ -14,7 +14,7 @@ fwpanel-protocol = { path = "../fwpanel-protocol" }
 zbus = { version = "5", default-features = false, features = ["tokio"] }
 tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
 serde = "1.0.229"
-framework_lib = { version = "=0.6.5", default-features = false }
+framework_lib = { version = "=0.6.7", default-features = false }
 futures-util = "0.3.34"
 
 [dev-dependencies]
