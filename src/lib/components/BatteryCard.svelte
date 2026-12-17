@@ -1,11 +1,11 @@
 <script lang="ts">
-  import Badge from "$lib/components/Badge.svelte";
-  import Card from "$lib/components/Card.svelte";
-  import Gauge from "$lib/components/Gauge.svelte";
-  import Skeleton from "$lib/components/Skeleton.svelte";
-  import { healthPercent, humanError, int, time, volts } from "$lib/format";
-  import type { PowerSnapshot } from "$lib/types";
-  import type { Tone } from "$lib/ui";
+  import Badge from "#lib/components/Badge.svelte";
+  import Card from "#lib/components/Card.svelte";
+  import Gauge from "#lib/components/Gauge.svelte";
+  import Skeleton from "#lib/components/Skeleton.svelte";
+  import { healthPercent, humanError, int, time, volts } from "#lib/format.ts";
+  import type { PowerSnapshot } from "#lib/types.ts";
+  import type { Tone } from "#lib/ui.ts";
 
   let {
     power,

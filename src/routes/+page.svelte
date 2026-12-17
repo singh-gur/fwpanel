@@ -1,13 +1,13 @@
 <script lang="ts">
   import { invoke } from "@tauri-apps/api/core";
-  import BatteryCard from "$lib/components/BatteryCard.svelte";
-  import ChargeLimitControl from "$lib/components/ChargeLimitControl.svelte";
-  import Icon from "$lib/components/Icon.svelte";
-  import InputDeckCard from "$lib/components/InputDeckCard.svelte";
-  import PortsCard from "$lib/components/PortsCard.svelte";
-  import { humanError, time } from "$lib/format";
-  import type { InputDeckSnapshot, PortsSnapshot, PowerSnapshot, ServiceInfo } from "$lib/types";
-  import type { Tone } from "$lib/ui";
+  import BatteryCard from "#lib/components/BatteryCard.svelte";
+  import ChargeLimitControl from "#lib/components/ChargeLimitControl.svelte";
+  import Icon from "#lib/components/Icon.svelte";
+  import InputDeckCard from "#lib/components/InputDeckCard.svelte";
+  import PortsCard from "#lib/components/PortsCard.svelte";
+  import { humanError, time } from "#lib/format.ts";
+  import type { InputDeckSnapshot, PortsSnapshot, PowerSnapshot, ServiceInfo } from "#lib/types.ts";
+  import type { Tone } from "#lib/ui.ts";
 
   // Service connection state. Kinds map to the stable "service-*" prefixes
   // produced by src-tauri/src/service.rs.

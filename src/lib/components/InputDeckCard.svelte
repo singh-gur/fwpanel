@@ -1,11 +1,11 @@
 <script lang="ts">
-  import Badge from "$lib/components/Badge.svelte";
-  import Card from "$lib/components/Card.svelte";
-  import Icon from "$lib/components/Icon.svelte";
-  import Skeleton from "$lib/components/Skeleton.svelte";
-  import { humanError, time } from "$lib/format";
-  import type { DeckState, InputDeckSnapshot, PortsSnapshot } from "$lib/types";
-  import type { Tone } from "$lib/ui";
+  import Badge from "#lib/components/Badge.svelte";
+  import Card from "#lib/components/Card.svelte";
+  import Icon from "#lib/components/Icon.svelte";
+  import Skeleton from "#lib/components/Skeleton.svelte";
+  import { humanError, time } from "#lib/format.ts";
+  import type { DeckState, InputDeckSnapshot, PortsSnapshot } from "#lib/types.ts";
+  import type { Tone } from "#lib/ui.ts";
 
   let {
     card,

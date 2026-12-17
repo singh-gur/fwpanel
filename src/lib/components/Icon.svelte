@@ -1,7 +1,7 @@
 <script lang="ts">
   /* Inline stroke icons. Kept local (no icon dependency) and drawn on a
      24x24 grid so every glyph shares weight and optical size. */
-  import type { IconName } from "$lib/ui";
+  import type { IconName } from "#lib/ui.ts";
 
   let {
     name,

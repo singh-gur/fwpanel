@@ -1,5 +1,5 @@
 <script lang="ts">
-  import type { Tone } from "$lib/ui";
+  import type { Tone } from "#lib/ui.ts";
 
   /* Radial charge gauge. Every data-driven value is an SVG presentation
      attribute (stroke-dasharray, cx/cy) rather than an inline style, because

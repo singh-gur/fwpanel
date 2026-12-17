@@ -1,7 +1,7 @@
 <script lang="ts">
   import type { Snippet } from "svelte";
-  import Icon from "$lib/components/Icon.svelte";
-  import type { IconName } from "$lib/ui";
+  import Icon from "#lib/components/Icon.svelte";
+  import type { IconName } from "#lib/ui.ts";
 
   /* The single card shell used by every panel. Previously each card
      re-declared the same surface/heading CSS; keeping it here means one

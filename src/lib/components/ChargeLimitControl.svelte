@@ -1,11 +1,11 @@
 <script lang="ts">
   import { invoke } from "@tauri-apps/api/core";
-  import Badge from "$lib/components/Badge.svelte";
-  import Card from "$lib/components/Card.svelte";
-  import Icon from "$lib/components/Icon.svelte";
-  import Skeleton from "$lib/components/Skeleton.svelte";
-  import { humanError } from "$lib/format";
-  import type { ChargeLimitReading, ChargeLimits } from "$lib/types";
+  import Badge from "#lib/components/Badge.svelte";
+  import Card from "#lib/components/Card.svelte";
+  import Icon from "#lib/components/Icon.svelte";
+  import Skeleton from "#lib/components/Skeleton.svelte";
+  import { humanError } from "#lib/format.ts";
+  import type { ChargeLimitReading, ChargeLimits } from "#lib/types.ts";
 
   let {
     chargeLimit,

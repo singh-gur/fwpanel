@@ -1,7 +1,7 @@
 <script lang="ts">
   import type { Snippet } from "svelte";
-  import Icon from "$lib/components/Icon.svelte";
-  import type { IconName, Tone } from "$lib/ui";
+  import Icon from "#lib/components/Icon.svelte";
+  import type { IconName, Tone } from "#lib/ui.ts";
 
   /* Semantic pill. Tone carries meaning through colour AND the label text,
      never colour alone. */
